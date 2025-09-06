@@ -1,0 +1,72 @@
+/* --- Réglages généraux --- */
+body {
+  overflow-x: hidden; /* Évite le défilement horizontal */
+}
+
+/* --- Navigation --- */
+nav ul {
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Mobile menu caché par défaut */
+nav ul.mobile-hidden {
+  transform: translateX(100%);
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 70%;
+  background: white;
+  flex-direction: column;
+  padding: 60px 20px;
+  gap: 20px;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+/* --- Images --- */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* --- Sections --- */
+section {
+  padding: 60px 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 40px 15px;
+  }
+  h1, h2, h3 {
+    text-align: center;
+  }
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+  .hero h1 {
+    font-size: 2rem !important;
+  }
+  .hero p {
+    font-size: 1rem !important;
+  }
+}
+
+/* --- Formulaires --- */
+form input, form textarea, form select {
+  width: 100% !important;
+  max-width: 100%;
+  font-size: 1rem;
+}
+
+/* --- Boutons --- */
+.btn, button {
+  display: inline-block;
+  text-align: center;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}

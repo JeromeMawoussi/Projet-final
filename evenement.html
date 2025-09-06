@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Évènements - SILA-Group</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="IMAGE/logo sila group.jpg" alt="SILA-Group Logo" class="h-12">
+                <span class="text-xl font-bold text-red-600">SILA-GROUP</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-red-600">Accueil</a>
+                <a href="produits.html" class="text-gray-600 hover:text-red-600">Nos Produits</a>
+                <a href="apropos.html" class="text-gray-600 hover:text-red-600">À Propos</a>
+                <a href="evenements.html" class="text-red-600 font-medium">Nos Évènements</a>
+                <a href="contact.html" class="text-gray-600 hover:text-red-600">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Events Hero -->
+    <section class="bg-red-600 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Nos Évènements</h1>
+            <p class="text-xl max-w-2xl mx-auto">Découvrez notre participation aux différents salons et évènements</p>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Event 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up">
+                    <img src="IMAGE/salon d l'agriculture.jpg" alt="Salon de l'agriculture" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-bold mb-2 text-gray-800">Salon de l'Agriculture 2023</h2>
+                        <div class="flex items-center text-gray-500 mb-3">
+                            <i data-feather="calendar" class="w-4 h-4 mr-2"></i>
+                            <span>2023 à Abidjan</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Participation au salon national de l'agriculture où nous avons présenté nos produits et rencontré de nombreux partenaires potentiels.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="IMAGE/Foire 2.jpg" alt="Foire alimentaire Made In Togo" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-bold mb-2 text-gray-800">Foire Alimentaire Made In Togo</h2>
+                        <div class="flex items-center text-gray-500 mb-3">
+                            <i data-feather="calendar" class="w-4 h-4 mr-2"></i>
+                            <span>5-15 Juillet 2023</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Notre stand a attiré de nombreux visiteurs intéressés par nos purées de piment 100% naturelles lors de cette foire internationale.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up">
+                    <img src="IMAGE/formation des eentrprenurs agricole.jpg" alt="Formation entrepreneurs" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-bold mb-2 text-gray-800">Formation pour Entrepreneurs</h2>
+                        <div class="flex items-center text-gray-500 mb-3">
+                            <i data-feather="calendar" class="w-4 h-4 mr-2"></i>
+                            <span>12 Octobre 2023</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Nous avons partagé notre expérience dans la transformation agroalimentaire lors d'une formation organisée par le ministère du commerce.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <img src="IMAGE/Foire Evenement.jpg" alt="Exposition Grande Foire Internationale de Lomé" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-bold mb-2 text-gray-800">Exposition Foire Internationale du Togo</h2>
+                        <div class="flex items-center text-gray-500 mb-3">
+                            <i data-feather="calendar" class="w-4 h-4 mr-2"></i>
+                            <span>25 Novembre au 10 Décembre 2022</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">
+                            Participation à l'exposition annuelle des produits locaux où nous avons reçu le prix du meilleur produit transformé local.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-red-600 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Vous organisez un évènement ?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Contactez-nous pour participer ou sponsoriser votre évènement</p>
+            <a href="contact.html" class="inline-block bg-white hover:bg-gray-100 text-red-600 px-8 py-3 rounded-lg font-medium transition duration-300">
+                Nous Contacter
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="IMAGE/logo sila group.jpg" alt="SILA-Group Logo" class="h-10">
+                        <span class="text-xl font-bold">SILA-GROUP</span>
+                    </div>
+                    <p class="text-gray-400">Leader en transformation de piment au Togo depuis 2016.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Liens Utiles</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
+                        <li><a href="produits.html" class="text-gray-400 hover:text-white">Nos Produits</a></li>
+                        <li><a href="apropos.html" class="text-gray-400 hover:text-white">À Propos</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-white">Nos Évènements</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center space-x-2">
+                            <i data-feather="phone" class="w-4 h-4"></i>
+                            <span>+228 90 47 09 21</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i data-feather="mail" class="w-4 h-4"></i>
+                            <span>silagrouptogo@gmail.com</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i data-feather="map-pin" class="w-4 h-4"></i>
+                            <span>Djidjolé, Rue 101 AFG, Lomé</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 SILA-Group. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>
